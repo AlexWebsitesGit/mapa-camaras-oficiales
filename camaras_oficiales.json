@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T00:07:17.758755",
-  "total": 2371,
+  "generated_at": "2026-11-29T08:01:30.571929",
+  "total": 2372,
   "cameras": [
     {
       "id": "mg_10900",
@@ -168,6 +168,18 @@
       "image_url": "https://www.meteogalicia.gal/datosred/camaras/MeteoGalicia/Coron/ultima.jpg",
       "extra": {
         "concello": "Vilanova de Arousa"
+      }
+    },
+    {
+      "id": "mg_10133",
+      "name": "Xesteiras",
+      "lat": 42.6756,
+      "lon": -8.58618,
+      "source": "MeteoGalicia",
+      "source_url": "https://servizos.meteogalicia.gal/",
+      "image_url": "https://www.meteogalicia.gal/datosred/camaras/MeteoGalicia/Radar/ultima.jpg",
+      "extra": {
+        "concello": "Cuntis"
       }
     },
     {
