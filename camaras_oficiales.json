@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T22:36:58.371889",
-  "total": 2373,
+  "generated_at": "2026-12-20T01:29:48.458581",
+  "total": 2374,
   "cameras": [
     {
       "id": "mg_10900",
@@ -142,6 +142,18 @@
       "source": "MeteoGalicia",
       "source_url": "https://servizos.meteogalicia.gal/",
       "image_url": "https://www.meteogalicia.gal/datosred/camaras/MeteoGalicia/Corrubedo/ultima.jpg",
+      "extra": {
+        "concello": "Ribeira"
+      }
+    },
+    {
+      "id": "mg_10134",
+      "name": "Sálvora",
+      "lat": 42.47135,
+      "lon": -9.005851,
+      "source": "MeteoGalicia",
+      "source_url": "https://servizos.meteogalicia.gal/",
+      "image_url": "https://www.meteogalicia.gal/datosred/camaras/MeteoGalicia/Salvora/ultima.jpg",
       "extra": {
         "concello": "Ribeira"
       }
